@@ -479,7 +479,7 @@ fun GalleryGridScreen(
                     }
 
                     // Floating month bubble during fast scroll
-                    AnimatedVisibility(
+                    this@Box.AnimatedVisibility(
                         visible = gridState.isScrollInProgress && scrollMonthLabel.isNotBlank(),
                         enter = fadeIn(),
                         exit = fadeOut(),
@@ -505,7 +505,7 @@ fun GalleryGridScreen(
             }
 
             // Multi-select bottom action bar
-            AnimatedVisibility(
+            this@Box.AnimatedVisibility(
                 visible = state.isSelectionMode,
                 enter = fadeIn(),
                 exit = fadeOut(),
