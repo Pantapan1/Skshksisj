@@ -1,6 +1,5 @@
 package com.rl.fastgallery
 
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
@@ -479,7 +478,7 @@ fun GalleryGridScreen(
                     }
 
                     // Floating month bubble during fast scroll
-                    this@Box.AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = gridState.isScrollInProgress && scrollMonthLabel.isNotBlank(),
                         enter = fadeIn(),
                         exit = fadeOut(),
@@ -505,7 +504,7 @@ fun GalleryGridScreen(
             }
 
             // Multi-select bottom action bar
-            this@Box.AnimatedVisibility(
+            androidx.compose.animation.AnimatedVisibility(
                 visible = state.isSelectionMode,
                 enter = fadeIn(),
                 exit = fadeOut(),
